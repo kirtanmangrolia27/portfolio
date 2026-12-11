@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kirtan Mangrolia | Finance + Computer Science, Rutgers</title>
+<meta name="description" content="Kirtan Mangrolia: Computer Science and Finance double major at Rutgers–New Brunswick (May 2028). Financial modeling, quant and software projects.">
+<style>
+  :root { --ink:#16181d; --muted:#5b6270; --line:#e3e5ea; --accent:#1f4fd6; --bg:#fbfbfc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:960px; margin:0 auto; padding:56px 24px 72px; }
+  header h1 { font-size:40px; line-height:1.1; margin:0 0 8px; letter-spacing:-0.02em; }
+  header p { margin:0; color:var(--muted); font-size:18px; }
+  .links { margin-top:16px; display:flex; flex-wrap:wrap; gap:10px; }
+  .links a { color:var(--ink); text-decoration:none; border:1px solid var(--line); background:#fff; padding:7px 14px; border-radius:8px; font-size:14px; }
+  .links a:hover { border-color:var(--accent); color:var(--accent); }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:48px 0 14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; display:flex; flex-direction:column; text-decoration:none; color:inherit; transition:border-color .15s, transform .15s; }
+  .card:hover { border-color:var(--accent); transform:translateY(-2px); }
+  .card h3 { margin:0 0 4px; font-size:17px; }
+  .tag { font-size:12px; color:var(--muted); margin-bottom:10px; }
+  .card p { margin:0 0 12px; font-size:14.5px; color:#2b2f38; flex:1; }
+  .stat { font-weight:600; font-size:14px; color:var(--accent); }
+  .about { background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px; font-size:15.5px; }
+  .about ul { margin:8px 0 0; padding-left:20px; }
+  footer { margin-top:56px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Kirtan Mangrolia</h1>
+    <p>Computer Science + Finance double major, Rutgers–New Brunswick, May 2028. Seeking Summer 2027 internships in NY / NJ.</p>
+    <div class="links">
+      <a href="https://github.com/kirtanmangrolia27">GitHub</a>
+      <a href="https://www.linkedin.com/in/kirtan-mangrolia-440b5a427/">LinkedIn</a>
+      <a href="mailto:mangroliakirtan27@gmail.com">mangroliakirtan27@gmail.com</a>
+    </div>
+  </header>
+
+  <h2>Engineering &amp; AI</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/kirtanmangrolia27/order-book-engine"><h3>Limit Order Book Matching Engine</h3><div class="tag">C++20 · Docker · GitHub Actions</div><p>Exchange matching engine with price-time priority, limit/market/IOC/FOK orders and cancel/modify. Differential-tested against a reference model under sanitizers.</p><span class="stat">~30M orders/sec single-threaded</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/sec-filings-rag"><h3>LLM Q&amp;A over SEC 10-K Filings (RAG)</h3><div class="tag">Python · Ollama · embeddings · BM25</div><p>Retrieval-augmented generation over 29 companies' annual reports, scored against XBRL ground truth on 86 questions.</p><span class="stat">0% → 70% answer accuracy</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/lazy-prices-10k-nlp"><h3>NLP on 10-K Risk Factors</h3><div class="tag">Python · scikit-learn · SEC EDGAR API</div><p>Pulls 292 annual reports for 60 companies and scores year-over-year changes in risk-factor text with TF-IDF similarity.</p><span class="stat">292 filings analyzed</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/credit-risk-pd-model"><h3>Credit Default Prediction</h3><div class="tag">Python · scikit-learn · statsmodels</div><p>WoE logistic scorecard vs. gradient boosting on 30,000 accounts, with calibration, risk grades, expected loss and Basel IRB capital.</p><span class="stat">AUC 0.78</span></a>
+  </div>
+
+  <h2>Financial Modeling</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/kirtanmangrolia27/lbo-model"><h3>LBO Model</h3><div class="tag">Python · Excel</div><p>Illustrative $2.0bn buyout: sources &amp; uses, operating model, TLB / notes / revolver with cash sweep, returns attribution.</p><span class="stat">17.5% IRR / 2.24x MOIC</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/dcf-comps-engine"><h3>DCF &amp; Trading Comps Engine</h3><div class="tag">Python · SEC EDGAR XBRL</div><p>Automated DCF plus EV/Revenue, EV/EBITDA and P/E comps for U.S. public companies, with football field and research note.</p><span class="stat">Home Depot case study</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/merger-model"><h3>M&amp;A Accretion / Dilution</h3><div class="tag">Python</div><p>Illustrative $11.9bn deal with consideration mix, purchase price allocation, pro forma EPS and breakeven synergies.</p><span class="stat">Dilutive Yr 1 → accretive Yr 3</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/three-statement-fpa-model"><h3>Three-Statement Model &amp; FP&amp;A</h3><div class="tag">Python · Excel</div><p>Driver-based linked statements with scenarios and a revolver, plus a budget-vs-actual price/volume/mix bridge.</p><span class="stat">$28mm EBITDA variance explained</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/real-estate-proforma"><h3>Real Estate Pro Forma</h3><div class="tag">Python</div><p>Multifamily value-add acquisition: rent roll, NOI, debt and DSCR, LP/GP promote waterfall and sensitivities.</p><span class="stat">Levered IRR + waterfall</span></a>
+  </div>
+
+  <h2>Markets &amp; Risk</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/kirtanmangrolia27/portfolio-optimization"><h3>Portfolio Optimization</h3><div class="tag">Python</div><p>Mean-variance, risk parity, Ledoit-Wolf and Black-Litterman on 8 asset classes, judged out of sample with a walk-forward test.</p><span class="stat">0.79 Sharpe out of sample</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/var-risk-engine"><h3>VaR &amp; Expected Shortfall Engine</h3><div class="tag">Python</div><p>VaR and ES five ways, component VaR, Kupiec/Christoffersen backtests and historical stress tests on a $10mm portfolio.</p><span class="stat">~4,400 daily forecasts backtested</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/options-pricing-greeks"><h3>Options Pricing &amp; Greeks</h3><div class="tag">Python</div><p>Black-Scholes, binomial and Monte Carlo pricing, implied vol on the SPY chain and a delta-hedging simulation.</p><span class="stat">Hedging error 36% → 5%</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/yield-curve-fixed-income"><h3>Yield Curve &amp; Fixed Income</h3><div class="tag">Python</div><p>Treasury curve bootstrapping, Nelson-Siegel, duration/convexity/DV01, key-rate durations and PCA of curve moves.</p><span class="stat">PCA: 98.6% of variance</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/momentum-factor-backtest"><h3>Momentum Factor Backtest</h3><div class="tag">Python</div><p>Sector rotation and trend following net of costs, with Fama-French 5 + momentum attribution.</p><span class="stat">+15.4% in 2008 vs −36.8% SPY</span></a>
+    <a class="card" href="https://github.com/kirtanmangrolia27/pairs-trading-stat-arb"><h3>Pairs Trading (Stat Arb)</h3><div class="tag">Python</div><p>Rolling cointegration pairs backtest with OU half-life and z-score rules, reported honestly out of sample.</p><span class="stat">Engle-Granger cointegration</span></a>
+  </div>
+
+  <h2>About</h2>
+  <div class="about">
+    Double majoring in Computer Science and Finance at Rutgers–New Brunswick. Every project above is public with code and results you can rerun.
+    <ul>
+      <li>Financial Services Representative, Primerica (2026–present)</li>
+      <li>Head of Social Services, BAPS Swaminarayan Sanstha (2020–present): event budgets and a 20+ volunteer team</li>
+      <li>Rutgers: Little Investment Bankers of Rutgers, Rutgers Finance Society, RBS Finance Club, Quantitative Finance Club, USACS, HackRU</li>
+    </ul>
+  </div>
+
+  <footer>Kirtan Mangrolia · U.S. Citizen · Elmwood Park, NJ</footer>
+</main>
+</body>
+</html>
